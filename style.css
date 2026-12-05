@@ -1,0 +1,121 @@
+/* Mohammed Bilal - Personal Portfolio
+   A clean, student-friendly design with calm navy and soft green colors. */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f4f6f5;
+    color: #263238;
+    line-height: 1.7;
+    padding: 40px 18px;
+}
+
+body > h1,
+body > h2,
+body > p {
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+body > h1 {
+    margin-top: 10px;
+    padding: 38px 42px 8px;
+    background: #17324d;
+    color: #ffffff;
+    font-size: 2.5rem;
+    letter-spacing: 0.3px;
+    border-radius: 18px 18px 0 0;
+}
+
+body > h2:first-of-type {
+    background: #17324d;
+    color: #c9e5d5;
+    padding: 0 42px 32px;
+    font-size: 1.15rem;
+    font-weight: 500;
+    border-radius: 0 0 18px 18px;
+}
+
+body > p:first-of-type {
+    margin-top: 24px;
+    padding: 24px 28px;
+    background: #ffffff;
+    border-left: 5px solid #6b9b82;
+    border-radius: 10px;
+}
+
+body > h2:not(:first-of-type) {
+    margin-top: 24px;
+    padding: 15px 22px 5px;
+    background: #ffffff;
+    color: #17324d;
+    border-radius: 12px 12px 0 0;
+    font-size: 1.25rem;
+}
+
+body > h2:not(:first-of-type) + p {
+    padding: 8px 22px 18px;
+    background: #ffffff;
+    border-radius: 0 0 12px 12px;
+    margin-bottom: 12px;
+}
+
+body > p:not(:first-of-type) {
+    background: #ffffff;
+    padding: 8px 22px;
+    margin-bottom: 0;
+}
+
+body > p a {
+    display: inline-block;
+    margin: 8px 8px 18px 0;
+    padding: 10px 20px;
+    background: #17324d;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+body > p a:hover {
+    background: #426b58;
+    transform: translateY(-2px);
+}
+
+body > p:last-child {
+    padding-bottom: 24px;
+    border-radius: 0 0 12px 12px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 18px 12px;
+    }
+
+    body > h1 {
+        padding: 28px 22px 6px;
+        font-size: 2rem;
+    }
+
+    body > h2:first-of-type {
+        padding: 0 22px 24px;
+    }
+
+    body > h2:not(:first-of-type) {
+        font-size: 1.1rem;
+    }
+}
+.profile-pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 25%;
+}
